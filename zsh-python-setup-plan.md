@@ -62,6 +62,13 @@ Add after the fzf/zoxide block and before `eval "$(starship init zsh)"`:
 #  PYTHON — uv
 # =============================================
 
+# Install python and make it global.
+# uv python install 3.12.11
+# mkdir -p ~/.local/bin
+# ln -s $(uv python find 3.12.11) ~/.local/bin/python
+# ln -s $(uv python find 3.12.11) ~/.local/bin/python3
+export PATH="$HOME/.local/bin:$PATH"
+
 # uv shell completions
 eval "$(uv generate-shell-completion zsh)"
 eval "$(uvx --generate-shell-completion zsh)"   # uvx = uv tool run

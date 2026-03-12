@@ -47,6 +47,13 @@ If Homebrew is not installed:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
+Run these commands in your terminal to add Homebrew to your PATH:
+```bash
+  echo >> /Users/sergei/.zprofile
+  echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> /Users/sergei/.zprofile
+  eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+```
+
 Install all external CLI tools in one command:
 ```bash
 brew install fzf zoxide bat eza ripgrep fd git-delta
